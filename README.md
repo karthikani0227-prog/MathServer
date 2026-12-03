@@ -278,9 +278,12 @@ MAILERS = {
 ```
 
 ## SERVER SIDE PROCESSING:
+<img width="1347" height="822" alt="Screenshot 2026-12-03 202523" src="https://github.com/user-attachments/assets/a346d0ec-efb2-4bd9-abaa-c1550d93643f" />
 
 
 ## HOMEPAGE:
+<img width="1920" height="1080" alt="Screenshot 2026-12-03 203029" src="https://github.com/user-attachments/assets/dd509a14-8096-4d3d-8d37-11c23e6eab4e" />
+
 
 ## OUTPUT:
 <img width="1418" height="565" alt="surface" src="https://github.com/user-attachments/assets/98d7dff5-82c0-4569-9055-4a91ea6b465e" />
